@@ -1,31 +1,70 @@
-# Prithika Senthilkumar — Personal Portfolio
+Prithika Senthilkumar – Personal Portfolio
 
-A responsive, one-page portfolio website built with HTML, CSS and JavaScript.
+Welcome to my personal portfolio! I am an Electronics and Communication Engineering student at Sathyabama Institute of Science and Technology, Chennai.
 
-## Features
-- About, skills, projects and contact sections
-- Responsive layout for mobile and desktop
+About Me
+
+I am interested in electronics, programming, technology and problem-solving. I enjoy learning new skills, working on projects and exploring innovative ideas.
+
+Skills
+
+- C Programming Basics
+- Basic Electronics
+- Computer Basics
+- MS Excel
+- MS Word
+- PowerPoint
+- Communication
+- Team Coordination
+- Event Management
+
+Projects & Activities
+
+1. 3-Phase Transmission Line Fault Detection System
+
+An ECE team project focused on understanding and detecting faults in a three-phase transmission line model.
+
+2. Water Detection Alert Prototype
+
+A team project developed during a 24-hour hackathon that detects water and triggers an audible alert.
+
+3. ECE Talent Hunt – Compering
+
+Participated in hosting the ECE Talent Hunt prize distribution ceremony and developed communication and coordination skills.
+
+4. Internet of Things – MyCaptain
+
+Completed an introductory learning course in Internet of Things.
+
+Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- GitHub
+- GitHub Pages
+
+Website Features
+
+- Responsive one-page portfolio
+- About Me section
+- Skills section
+- Projects and activities
+- Contact section
 - Dark mode toggle
-- GitHub Pages-ready (no build tools required)
+- Mobile-friendly design
 
-## Run locally
-1. Download or clone this repository.
-2. Open `index.html` in a browser.
+Live Website
 
-## Publish with GitHub Pages
-1. Create a GitHub repository named `prithika-portfolio` (or another name you prefer).
-2. Upload `index.html` and this `README.md` to the repository's root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then save.
-6. Wait for GitHub Pages to publish the site. Your live link will look like:
-   `https://YOUR-GITHUB-USERNAME.github.io/prithika-portfolio/`
-7. Replace the example URL above with your actual live link after publishing.
+Visit my portfolio:
 
-## Before submitting
-- [x] Added your email address to `index.html`.
-- [x] Added your GitHub profile link: `https://github.com/Prithikas15012009`.
-- [ ] Add your LinkedIn profile link if you want to include it.
-- [ ] Check your education, project descriptions and skills for accuracy.
-- [ ] Test the website on a phone and a laptop.
-- [ ] Add the actual live website link here after GitHub Pages deployment.
+https://prithikas15012009.github.io/prithika-portfolio/
+
+Contact
+
+- Email: Prithika15012009@gmail.com
+- GitHub: https://github.com/Prithikas15012009
+
+---
+
+Thank you for visiting my portfolio!
