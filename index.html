@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prithika Senthilkumar — ECE student portfolio, skills, projects and achievements.">
+  <title>Prithika Senthilkumar | ECE Portfolio</title>
+  <style>
+    :root {
+      --bg: #f7f8fc; --surface: #ffffff; --text: #171923; --muted: #626879;
+      --accent: #3157d5; --accent-soft: #e9eeff; --border: #e4e7ef;
+      --shadow: 0 14px 38px rgba(25, 35, 70, .07);
+    }
+    body.dark {
+      --bg: #10131d; --surface: #191e2b; --text: #f3f5fb; --muted: #b1b8c9;
+      --accent: #9aafff; --accent-soft: #252f50; --border: #30384a;
+      --shadow: 0 14px 38px rgba(0,0,0,.22);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.65; transition: background .2s, color .2s; }
+    a { color: inherit; }
+    .wrap { width: min(1060px, calc(100% - 40px)); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--surface) 90%, transparent); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: -.5px; text-decoration: none; }
+    .navlinks { display: flex; align-items: center; gap: 22px; }
+    .navlinks a { text-decoration: none; color: var(--muted); font-size: .94rem; }
+    .navlinks a:hover { color: var(--accent); }
+    button, .button { border: 0; border-radius: 999px; padding: 11px 17px; font: inherit; font-weight: 650; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+    .theme { background: var(--accent-soft); color: var(--text); }
+    .primary { background: var(--accent); color: white; }
+    .secondary { border: 1px solid var(--border); color: var(--text); background: var(--surface); }
+    main { padding: 52px 0 70px; }
+    .hero { display: grid; grid-template-columns: 1.5fr .8fr; align-items: center; gap: 40px; padding: 55px 0 70px; }
+    .eyebrow { color: var(--accent); font-weight: 750; letter-spacing: 1.4px; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-size: clamp(2.5rem, 7vw, 4.6rem); line-height: 1.05; letter-spacing: -2.5px; margin: 13px 0 20px; }
+    h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); letter-spacing: -1px; margin: 0 0 10px; }
+    h3 { margin: 0 0 8px; font-size: 1.15rem; }
+    p { color: var(--muted); margin: 0 0 15px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+    .profile-card { background: var(--surface); border: 1px solid var(--border); border-radius: 28px; padding: 30px; box-shadow: var(--shadow); text-align: center; }
+    .avatar { width: 130px; height: 130px; border-radius: 50%; margin: 0 auto 18px; display: grid; place-items: center; background: linear-gradient(135deg, #dce5ff, #f4ddff); color: #273e9a; font-size: 2.5rem; font-weight: 850; }
+    .profile-card strong { display: block; font-size: 1.1rem; }
+    .profile-card small { color: var(--muted); }
+    section { padding: 34px 0; scroll-margin-top: 85px; }
+    .section-head { margin-bottom: 22px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 23px; box-shadow: var(--shadow); }
+    .tagrow { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
+    .tag { background: var(--accent-soft); color: var(--text); padding: 6px 11px; border-radius: 999px; font-size: .84rem; }
+    .project-meta { font-size: .84rem; color: var(--accent); font-weight: 700; margin-bottom: 8px; }
+    .contact-box { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; background: var(--accent-soft); border-radius: 24px; padding: 28px; }
+    .contact-box p { margin-bottom: 0; }
+    footer { border-top: 1px solid var(--border); padding: 24px 0; color: var(--muted); font-size: .9rem; }
+    .note { font-size: .82rem; margin-top: 12px; }
+    @media (max-width: 720px) {
+      .navlinks { gap: 12px; } .navlinks a { display: none; }
+      .hero { grid-template-columns: 1fr; padding-top: 35px; }
+      .profile-card { max-width: 360px; }
+      .grid { grid-template-columns: 1fr; }
+      main { padding-top: 20px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">PS. / Portfolio</a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      <button class="theme" id="themeToggle" type="button" aria-label="Toggle dark mode">☾ Theme</button>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap" id="home">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Electronics & Communication Engineering Student</div>
+      <h1>Hi, I'm<br>Prithika.</h1>
+      <p>I’m an ECE student at Sathyabama Institute of Science and Technology, interested in electronics, problem-solving and learning how technology can solve real-world challenges.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">Explore my projects ↗</a>
+        <a class="button secondary" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="avatar" aria-label="Initials PS">PS</div>
+      <strong>Prithika Senthilkumar</strong>
+      <small>ECE · Sathyabama, Chennai</small>
+      <div class="tagrow" style="justify-content:center"><span class="tag">Curious learner</span><span class="tag">Team-oriented</span></div>
+    </aside>
+  </div>
+
+  <section id="about">
+    <div class="section-head"><div class="eyebrow">A little introduction</div><h2>About me</h2></div>
+    <div class="card">
+      <p>I am pursuing Electronics and Communication Engineering at Sathyabama Institute of Science and Technology. I enjoy exploring technical concepts, working with a team and taking part in activities that help me build confidence and communication skills.</p>
+      <p>My current learning interests include programming, basic electronics, IoT and artificial intelligence. I’m eager to keep learning through projects, workshops and internships.</p>
+      <div class="tagrow"><span class="tag">Sathyabama Institute of Science and Technology</span><span class="tag">ECE</span><span class="tag">Chennai, India</span></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-head"><div class="eyebrow">What I'm learning</div><h2>Skills</h2></div>
+    <div class="grid">
+      <article class="card"><h3>Technical skills</h3><p>Foundational skills I have learned and practised.</p><div class="tagrow"><span class="tag">C programming basics</span><span class="tag">Basic electronics</span><span class="tag">Computer basics</span><span class="tag">MS Excel</span><span class="tag">MS Word</span><span class="tag">PowerPoint</span></div></article>
+      <article class="card"><h3>People & communication</h3><p>Skills developed through class and event responsibilities.</p><div class="tagrow"><span class="tag">Team coordination</span><span class="tag">Event compering</span><span class="tag">Communication</span><span class="tag">Management</span><span class="tag">Tamil</span><span class="tag">English</span><span class="tag">Basic Hindi</span></div></article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-head"><div class="eyebrow">Learning by doing</div><h2>Projects & activities</h2></div>
+    <div class="grid">
+      <article class="card">
+        <div class="project-meta">KAIROS 2027 · ECE project</div>
+        <h3>3-Phase Transmission Line Fault Detection System</h3>
+        <p>A team project exploring the concept of detecting faults in a three-phase transmission-line model. The project is currently in development.</p>
+        <div class="tagrow"><span class="tag">Power systems</span><span class="tag">Fault detection</span><span class="tag">Team project</span></div>
+      </article>
+      <article class="card">
+        <div class="project-meta">Dexathon · 24-hour hackathon</div>
+        <h3>Water Detection Alert Prototype</h3>
+        <p>A prototype that detects the presence of water and triggers an audible alert, developed as part of a team hackathon project.</p>
+        <div class="tagrow"><span class="tag">Sensors</span><span class="tag">Basic circuits</span><span class="tag">Prototype</span></div>
+      </article>
+      <article class="card">
+        <div class="project-meta">College activity</div>
+        <h3>ECE Talent Hunt – Compering</h3>
+        <p>Helped host the ECE Talent Hunt prize distribution programme, building stage communication and event coordination experience.</p>
+        <div class="tagrow"><span class="tag">Public speaking</span><span class="tag">Coordination</span></div>
+      </article>
+      <article class="card">
+        <div class="project-meta">Learning</div>
+        <h3>Internet of Things – MyCaptain</h3>
+        <p>Participated in an Internet of Things learning course to build introductory knowledge of connected devices and the IoT field.</p>
+        <div class="tagrow"><span class="tag">IoT fundamentals</span><span class="tag">Continuous learning</span></div>
+      </article>
+    </div>
+    <p class="note">Project descriptions are intentionally written at a beginner level. Update the status and details as your work progresses.</p>
+  </section>
+
+  <section id="contact">
+    <div class="section-head"><div class="eyebrow">Let's connect</div><h2>Contact</h2></div>
+    <div class="contact-box">
+      <div><h3>Have an opportunity or a project idea?</h3><p>I’d be happy to connect and learn.</p></div>
+      <div class="hero-actions" style="margin:0">
+        <!-- Replace the LinkedIn link with your own profile before publishing. -->
+        <a class="button primary" href="mailto:Prithika15012009@gmail.com">Email me</a>
+        <a class="button secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="button secondary" href="https://github.com/Prithikas15012009" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <p class="note">Your email and GitHub profile are linked. Add your LinkedIn profile link if you want to include it.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="year"></span> Prithika Senthilkumar · Built with curiosity and a willingness to learn.</div></footer>
+<script>
+  const toggle = document.getElementById('themeToggle');
+  toggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+    toggle.textContent = document.body.classList.contains('dark') ? '☀ Light' : '☾ Theme';
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
